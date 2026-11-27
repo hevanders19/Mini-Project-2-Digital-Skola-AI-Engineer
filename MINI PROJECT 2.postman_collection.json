@@ -1,0 +1,149 @@
+{
+	"info": {
+		"_postman_id": "b00864d6-151d-4bda-ad99-c013ff482ea1",
+		"name": "MINI PROJECT 2",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "33832806"
+	},
+	"item": [
+		{
+			"name": "Gen Token",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"client_id\": \"client-app-01\",\n    \"client_secret\": \"rahasia-client-secret-789\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/token",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Search",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdHVkZW50X2FwcCIsImlhdCI6MTc5NTYxMTA4NywiZXhwIjoxNzk1NjEyODg3LCJqdGkiOiIzNGVlOThjODAyZDE3MWViMjdkMTc3YmY1YTNkYzNlYSJ9.uXFNAcKjUGfIGHi31qJhya5UJbdx3OOA7dUoUifIX0o",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/articles/search",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"articles",
+						"search"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Filter source & date_from",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdHVkZW50X2FwcCIsImlhdCI6MTc5NTYxMTA4NywiZXhwIjoxNzk1NjEyODg3LCJqdGkiOiIzNGVlOThjODAyZDE3MWViMjdkMTc3YmY1YTNkYzNlYSJ9.uXFNAcKjUGfIGHi31qJhya5UJbdx3OOA7dUoUifIX0o",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/articles/search?source=bbc&date_from=2025-01-01",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"articles",
+						"search"
+					],
+					"query": [
+						{
+							"key": "source",
+							"value": "bbc"
+						},
+						{
+							"key": "date_from",
+							"value": "2025-01-01"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Filter Page",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "stat",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "sales",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "risk-profile",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
